@@ -391,10 +391,14 @@ DSA/
 
 ---
 
-## 👤 Author
 
-**Mayur**
+## 👥 Authors
+
+| Role | Name | GitHub |
+|---|---|---|
+| **Author** | Mayuri Phad | [@mayuriphad](https://github.com/mayuriphad) |
+| **Co-Author** | Vijay Misal | [@vjymisal0](https://github.com/vjymisal0) |
+| **Co-Author** | Sudhir Bagad | — |
 
 ---
-
 > *This project demonstrates that data preprocessing is not optional — it is the foundation of any meaningful data science analysis. The dramatic visual difference between before and after cleaning plots, combined with improved ML accuracy, proves that investing time in data quality pays off significantly.*
