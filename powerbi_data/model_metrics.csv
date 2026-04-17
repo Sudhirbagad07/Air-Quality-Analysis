@@ -1,0 +1,6 @@
+Metric,Value,Label
+MAE,0.2646,0.2646
+RMSE,0.3832,0.3832
+R² Score,0.9295,92.9%
+Train Rows,661.0,661
+Test Rows,166.0,166
